@@ -57,7 +57,7 @@ while run:
 
     # Afficher les barres de vie
     draw_health_bar(fighter_1.health, 20, 40)
-    draw_health_bar(fighter_2.health, 405, 40)
+    draw_health_bar(fighter_2.health, 480, 40)
 
     # Déplacer les deux combattants
     fighter_1.move(SCREEN_WIDTH, SCREEN_HEIGHT, fighter_2)
